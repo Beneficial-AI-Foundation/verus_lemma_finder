@@ -20,7 +20,7 @@ classifiers = [
 
 dependencies = [
     "sentence-transformers>=2.2.0",
-    "numpy>=1.20.0",
+    "numpy>=2.4.4",
 ]
 
 [project.optional-dependencies]
